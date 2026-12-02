@@ -4,6 +4,8 @@
 <dict>
 	<key>CFBundleExecutable</key>
 	<string>Furl</string>
+	<key>CFBundleIconFile</key>
+	<string>Furl</string>
 	<key>CFBundleIdentifier</key>
 	<string>io.github.bearisbug.furl</string>
 	<key>CFBundleName</key>

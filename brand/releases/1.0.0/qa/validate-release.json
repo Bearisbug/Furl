@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "scope": "brand release manifest, provenance, hashes, file parsing, PNG alpha and declared SVG geometry groups",
+  "result": "PASS",
+  "mechanical_only": true,
+  "counts": {
+    "files": 13,
+    "masters": 1,
+    "images": 11,
+    "geometry_groups": 0,
+    "declared_checks": 4
+  },
+  "warnings": [
+    "Unlisted files: qa/validate-release.json",
+    "Mechanical PASS does not verify the truth of declared visual checks or approve the brand selection."
+  ],
+  "errors": [],
+  "ready_for_delivery": true,
+  "brand": "Furl",
+  "version": "1.0.0",
+  "images": [
+    {
+      "path": "master/furl-icon.svg",
+      "format": "svg",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "png/furl-icon-16.png",
+      "format": "png",
+      "width": 16,
+      "height": 16,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "png/furl-icon-32.png",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "png/furl-icon-64.png",
+      "format": "png",
+      "width": 64,
+      "height": 64,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "png/furl-icon-128.png",
+      "format": "png",
+      "width": 128,
+      "height": 128,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "png/furl-icon-256.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "png/furl-icon-512.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "png/furl-icon-1024.png",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "qa/sizes-light-dark.png",
+      "format": "png",
+      "width": 1000,
+      "height": 1104,
+      "alpha_min": 1,
+      "alpha_max": 1
+    },
+    {
+      "path": "qa/macos26-system-render.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha_min": 0,
+      "alpha_max": 1
+    },
+    {
+      "path": "qa/f04-vs-master.png",
+      "format": "png",
+      "width": 1024,
+      "height": 512,
+      "alpha_min": 1,
+      "alpha_max": 1
+    }
+  ],
+  "geometry_groups": {}
+}

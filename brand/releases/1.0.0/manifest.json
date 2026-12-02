@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "brand": "Furl",
+  "version": "1.0.0",
+  "masters": [
+    {
+      "path": "master/furl-icon.svg",
+      "kind": "vector"
+    }
+  ],
+  "files": [
+    {
+      "path": "master/furl-icon.svg",
+      "role": "master",
+      "format": "svg",
+      "sha256": "3f1f048681982da55116eca1060ef46e7d894fa11e9671980b30d2a5fe1b7b72",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "png/furl-icon-16.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "99d8eaeaa0e8d95a0c7777904f260c938fa21533c137908f125a04f3ee921a70",
+      "source_master": "master/furl-icon.svg",
+      "width": 16,
+      "height": 16,
+      "transparency": "required"
+    },
+    {
+      "path": "png/furl-icon-32.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "19997bae48ee22d56fa41e6915acb512c8f86a1771f4ccaeec22364b90b08636",
+      "source_master": "master/furl-icon.svg",
+      "width": 32,
+      "height": 32,
+      "transparency": "required"
+    },
+    {
+      "path": "png/furl-icon-64.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "899bba4a53987f495c88a4c8ce36e9de7ab57c13a7b738eb2baf50aa036ed9f5",
+      "source_master": "master/furl-icon.svg",
+      "width": 64,
+      "height": 64,
+      "transparency": "required"
+    },
+    {
+      "path": "png/furl-icon-128.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "0abaddc70c481ad228f1860499b3510d06f8f79c6dd4fd521d26cbea1b17da09",
+      "source_master": "master/furl-icon.svg",
+      "width": 128,
+      "height": 128,
+      "transparency": "required"
+    },
+    {
+      "path": "png/furl-icon-256.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "6347e44bc900a12f1bc5ca58bf56ee23a9e6d6a892166ec5f13f2b04bfe54903",
+      "source_master": "master/furl-icon.svg",
+      "width": 256,
+      "height": 256,
+      "transparency": "required"
+    },
+    {
+      "path": "png/furl-icon-512.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "f534bb96af31e7c38471bb07fff70f3bb2d51eb4d8b6abd1c56f9675e612445f",
+      "source_master": "master/furl-icon.svg",
+      "width": 512,
+      "height": 512,
+      "transparency": "required"
+    },
+    {
+      "path": "png/furl-icon-1024.png",
+      "role": "application",
+      "format": "png",
+      "sha256": "b81f4e91587ec1f01182aec8908fc9981fe4dd9d41486e0cd7ae65cf5eafad76",
+      "source_master": "master/furl-icon.svg",
+      "width": 1024,
+      "height": 1024,
+      "transparency": "required"
+    },
+    {
+      "path": "Furl.icns",
+      "role": "application",
+      "format": "icns",
+      "sha256": "f6d412140c05ca15070c972e36cddd49254d24a3b0d7f1091b7593f2b48976e9"
+    },
+    {
+      "path": "source/make_icon.py",
+      "role": "source",
+      "format": "py",
+      "sha256": "d35ce540d7df82d3e064d581a8c806ff25fbf4cec462ad99fef98a45d70fa5ab"
+    },
+    {
+      "path": "qa/sizes-light-dark.png",
+      "role": "evidence",
+      "format": "png",
+      "sha256": "40f3b3379e1bcc07bdd0efe186fe3b0f5286e20e29601e9374edab1c8512c64b",
+      "width": 1000,
+      "height": 1104
+    },
+    {
+      "path": "qa/macos26-system-render.png",
+      "role": "evidence",
+      "format": "png",
+      "sha256": "04cf5d256a205492c0bb8bda9f3c158ad1deb9140c6ea3e009530c96e21e9d40",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "qa/f04-vs-master.png",
+      "role": "evidence",
+      "format": "png",
+      "sha256": "5c2358de4899ad7ffd53318b255c8152e353b25c25d0d492d1174482cfd877db",
+      "width": 1024,
+      "height": 512
+    }
+  ],
+  "checks": {
+    "small_sizes_light_dark": {
+      "status": "pass",
+      "evidence": "qa/sizes-light-dark.png"
+    },
+    "macos26_system_render": {
+      "status": "pass",
+      "evidence": "qa/macos26-system-render.png"
+    },
+    "matches_selected_f04": {
+      "status": "pass",
+      "evidence": "qa/f04-vs-master.png"
+    },
+    "monochrome_reverse": {
+      "status": "not_applicable",
+      "reason": "只交付 App 图标，没有单色或反白版本的用途"
+    }
+  }
+}

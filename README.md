@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/releases/1.0.0/png/furl-icon-256.png" width="128" alt="Furl icon"></p>
+
 # Furl
 
 Furl is a tiny macOS menu bar icon hider: one Swift file (about 80 lines, AppKit only, no dependencies) that uses about 12 MB of memory.
@@ -41,6 +43,8 @@ cp -R build/Furl.app /Applications/
 ```
 
 `./build.sh` produces `build/Furl.app` (ad-hoc signed, compiled for the current Mac's architecture). Open `/Applications/Furl.app` after copying.
+
+`./release.sh` builds a universal (arm64 + x86_64) app, signs it with a Developer ID certificate, notarizes and staples it, and writes `build/Furl-<version>.zip`. It needs your own certificate and App Store Connect API key; the required environment variables are listed at the top of the script.
 
 ## Launch at Login
 
