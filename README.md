@@ -33,9 +33,17 @@ Why it stays small:
 - The chevron and divider are drawn with `NSBezierPath` instead of loading SF Symbols, saving about 0.6 MB.
 - The divider image is removed while collapsed.
 
-## Build & Install
+## Install
 
-Requires Xcode Command Line Tools (`swiftc`). No prebuilt or notarized download is available yet; build from source:
+```sh
+brew install --cask bearisbug/tap/furl
+```
+
+Or download the zip from [Releases](https://github.com/Bearisbug/Furl/releases) and move `Furl.app` to `/Applications`. Releases are universal (Apple Silicon and Intel), signed with Developer ID and notarized. The cask installs only on macOS 13 through 26.
+
+## Build from Source
+
+Requires Xcode Command Line Tools (`swiftc`):
 
 ```sh
 ./build.sh
@@ -83,7 +91,9 @@ Furl 是一个极小的 macOS 菜单栏图标隐藏工具，单个 Swift 文件�
 
 **构建与安装**
 
-需要 Xcode Command Line Tools（`swiftc`），目前没有预编译或公证过的下载包，只能从源码构建：
+用 `brew install --cask bearisbug/tap/furl` 安装，或从 Releases 下载已签名公证的 zip，把 Furl.app 移到 /Applications。Homebrew 只在 macOS 13–26 上安装。
+
+从源码构建需要 Xcode Command Line Tools（`swiftc`）：
 
 ```sh
 ./build.sh
