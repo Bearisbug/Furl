@@ -1,10 +1,14 @@
 <p align="center"><img src="brand/releases/1.0.0/png/furl-icon-256.png" width="128" alt="Furl icon"></p>
 
+<p align="center">English | <a href="README.zh-CN.md">简体中文</a></p>
+
 # Furl
 
 Furl is a tiny macOS menu bar icon hider: one Swift file (about 80 lines, AppKit only, no dependencies) that uses about 12 MB of memory.
 
 The name comes from *furl* (to roll up a sail or flag; *unfurl* is to spread it out).
+
+<p align="center"><img src="docs/demo.gif" width="424" alt="Clicking the chevron hides and shows the icons to the left of the divider"></p>
 
 ## Usage
 
@@ -77,33 +81,3 @@ defaults delete io.github.bearisbug.furl
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-## 中文说明
-
-Furl 是一个极小的 macOS 菜单栏图标隐藏工具，单个 Swift 文件（约 80 行，仅用 AppKit，无依赖），常驻内存 11.7–12.2 MB，空闲 CPU 0%。名字来自 furl（卷起风帆或旗帜）。
-
-**用法**
-
-- 启动后菜单栏出现箭头 `‹` 和左侧细竖线，默认收起。
-- 按住 `⌘` 把想藏的图标拖到竖线左边；各图标位置由 macOS 记住。
-- 点箭头收起或展开：收起显示 `‹`，展开显示 `›` 和竖线。竖线被拖到箭头右边时不会收起，防止箭头自己被挤出屏幕。
-- 右键箭头弹出菜单，只有「退出 Furl」一项。
-
-**构建与安装**
-
-用 `brew install --cask bearisbug/tap/furl` 安装，或从 Releases 下载已签名公证的 zip，把 Furl.app 移到 /Applications。Homebrew 只在 macOS 13–26 上安装。
-
-从源码构建需要 Xcode Command Line Tools（`swiftc`）：
-
-```sh
-./build.sh
-cp -R build/Furl.app /Applications/
-```
-
-`./build.sh` 生成 `build/Furl.app`（ad-hoc 签名，按当前 Mac 架构编译）。开机自启在「系统设置 › 通用 › 登录项与扩展 › 登录时打开」中点 `+` 选 Furl。卸载时右键退出、删除 `Furl.app`，再运行 `defaults delete io.github.bearisbug.furl` 删掉保存的图标位置。
-
-**限制**
-
-- 声明的最低系统为 macOS 13，但只在 Apple Silicon 的 macOS 26.7.3 上测过。
-- 预计不能在 macOS 27 上工作（未实测）：据其他菜单栏管理工具的说明，macOS 27 将整条菜单栏画在 `MenuBarAgent` 的同一个窗口里，拉长分隔条藏不住图标。
-- 刘海屏 MacBook：刘海右边放不下的图标展开后仍会被挡住，没有第二排下拉栏。展开时 Furl 自身占约 62 pt（箭头 38 + 竖线 24）。
